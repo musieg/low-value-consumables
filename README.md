@@ -55,8 +55,7 @@ python3 app.py --host 127.0.0.1 --port 18090
 
 ### 截图
 
-<!-- TODO: 在此添加截图，例如 docs/screenshot-dashboard.png -->
-_截图待补充（placeholder）：仪表盘 / 领用发放 / 报损管理 / 采购建议。_
+![仪表盘 / Dashboard](docs/screenshot.png)
 
 ### 许可证
 
@@ -112,8 +111,7 @@ Demo data (example departments/centres/teams, employees, categories, issuance/da
 
 ### Screenshots
 
-<!-- TODO: add screenshots here, e.g. docs/screenshot-dashboard.png -->
-_Screenshots placeholder: dashboard / issuance / damage management / procurement suggestions._
+![Dashboard / 仪表盘](docs/screenshot.png)
 
 ### License
 
